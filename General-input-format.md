@@ -38,7 +38,7 @@ The "simulation" tag is the root tag and shall always be present. Additionally, 
 - [The &lt;boundaryconditions&gt; context](https://github.com/akva2/IFEM/wiki/Boundaryconditions-context)
 - [The &lt;discretization&gt; context](https://github.com/akva2/IFEM/wiki/Discretization-context)
 - [The &lt;eigensolver&gt; context](https://github.com/akva2/IFEM/wiki/Eigensolver-context)
-- [The &lt;geometry&gt; context](/IFEM_settings_geometry "wikilink")
+- [The &lt;geometry&gt; context](https://github.com/akva2/IFEM/wiki/Geometry-context)
 - [The &lt;linearsolver&gt; context](/IFEM_settings_linear_solver "wikilink")
 - [The &lt;nonlinearsolver&gt; context](/IFEM_settings_nonlinear_solver "wikilink")
 - [The &lt;postprocessing&gt; context](/IFEM_settings_postprocessing "wikilink")
