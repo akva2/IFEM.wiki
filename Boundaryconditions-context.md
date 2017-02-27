@@ -16,7 +16,7 @@ Use this to define Dirichlet-type boundary conditions.
 ` t1 - If using local axes in 3D, this is the first tangent direction (x,y,z)`
 -   Value: A constant number or a function expression, in accordance with the given type. A blank value gives a homogenous Dirichlet condition.
 
-See the [expression functions](/IFEM_expression_functions "wikilink") page for the symbolic expression syntax.
+See the [expression functions](https://github.com/akva2/IFEM/wiki/Expression-functions) page for the symbolic expression syntax.
 
 Example:
 ``` xml
@@ -36,7 +36,7 @@ Attributes:
  * direction - The direction of the Neumann condition for vector fields (0 = along normal, 1,2,3 for a given global coordinate direction)
 Value: * The constant, slope or expression function in accordance with the given type.
 
-See the [expression functions](/IFEM_expression_functions "wikilink") page for the symbolic expression syntax.
+See the [expression functions](https://github.com/akva2/IFEM/wiki/Expression-functions) page for the symbolic expression syntax.
 
 Example:
 ``` xml
