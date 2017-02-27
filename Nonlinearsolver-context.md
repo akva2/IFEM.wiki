@@ -112,6 +112,7 @@ Use this to control the line search tolerance (when to switch to a simple line s
 Example:
 ``` xml
 <eta>1.e0e-3</eta>
+```
 
 &lt;printSlow&gt;
 -----------
@@ -123,7 +124,7 @@ Use this to print out the worst DOFs, i.e., the DOFs with the largest contributi
 This option can be useful as a model debugging tool, to help pinpoint problem regions in numerically unstable models. The DOFs are identified with the global node number and the local DOF withing that node. The DOF type is also printed if the model contains DOFs of different types.
 
 Example:
-``` xml
+```xml
 <printSlow>5</printSlow>
 ```
 
