@@ -13,4 +13,4 @@ Welcome to the IFEM wiki. Your guide to everything IFEM.
 ## Developing in IFEM
 -   [General input file format](General-input-format "wikilink")
 -   [Symbolic expression support](IFEM_expression_functions "wikilink")
--   [Regression testing in IFEM](IFEM_testing "wikilink")
+-   [Regression testing in IFEM](https://github.com/akva2/IFEM/wiki/Test-suite)
