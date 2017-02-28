@@ -1,9 +1,25 @@
-The &lt;adaptive&gt; context
+## The _adaptive_ context
 ======================
 
 The &lt;adaptive&gt; context is used for everything related to adaptive simulations.
+Example:
+``` xml
+  <adaptive>                                                                   
+    <maxstep>3</maxstep>                                                       
+    <beta type="truebeta">7</beta>                                                             
+    <maxdof>10000</maxdof>                                                     
+    <errtol>0.000001</errtol>                                                  
+    <knot_mult>1</knot_mult>                                                   
+    <scheme>isotropic_function</scheme>                                        
+    <use_norm>1</use_norm>                                                     
+    <use_sub_norm>1</use_sub_norm>                                             
+    <store_eps_mesh/>                                                          
+    <test_linear_independence/>                                                
+  </adaptive>                                                                  
+```
 
-&lt;maxstep&gt;
+
+### maxstep
 ---------
 Termination criterium. The maximum number of adaptive steps to perform.
 -   Attributes: None
@@ -14,7 +30,7 @@ Example:
 <maxstep>10</maxstep>
 ```
 
-&lt;maxdof&gt;
+### maxdof
 --------
 Termination criterium. The maximum number of degrees of freedom to allow in model.
 -   Attributes: None
@@ -25,7 +41,7 @@ Example:
 <maxdof>10000</maxdof>
 ```
 
-&lt;errtol&gt;
+### errtol
 --------
 Termination criterium. The error tolerance used (when analytic solution is available). Measured in percentage.
 -   Attributes: None
@@ -36,7 +52,7 @@ Example:
 <errtol>0.00001</errtol>
 ```
 
-&lt;beta&gt;
+### beta
 ------
 How many elements shall be refined in each iteration. Measured in percentage. There are 3 variations on this:
 -   **Elements**: Tags the beta percent elements with largest error and refines these as according to the selected scheme.
