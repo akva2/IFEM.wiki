@@ -42,3 +42,37 @@ $ make check-commits-all
 You can control the number of threads used by the CHECK_THREADS environment variable (defaults to 3).
 
 You can do a compile-only test by setting the environment variable CHECK_MODE to 'buildonly'.
+
+Adding a regression test
+------------
+IFEM has built-in regression testing, using a custom script and the CTest framework.
+
+Adding a regression test is fairly simple. It consists of two steps:
+
+-   Create a .reg file. A .reg file is a simple text file on the format
+
+```
+|                                  |
+|----------------------------------|
+| params to program
+ <blank line>
+ output from program to check for  |
+```
+
+-   Add it to the CTest tests. This is done through CMakeLists.txt, example entry
+
+```cmake
+ifem_add_test(${TESTFILE} ${APPLICATION})
+```
+
+Adding a unit test
+------
+IFEM has built-in unit testing, using a combination of the gtest and CTest frameworks.
+
+To add a unit test, simply create a .C file in the Test subdirectory of your application.
+Make sure to add the unit tests in cmake using
+```cmake
+include(IFEMTesting)
+add_check_target()
+```
+at the end of your CMakeLists.txt.
