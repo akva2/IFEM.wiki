@@ -12,5 +12,4 @@ Welcome to the IFEM wiki. Your guide to everything IFEM.
 -  [Parallel computations](Parallel-computations "wikilink")
 
 ## Developing in IFEM
--   [General input file format](General-input-format "wikilink")
 -   [Regression testing in IFEM](Test-suite "wikilink")
