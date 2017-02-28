@@ -65,7 +65,7 @@ Example:
 ```
 
 ### knot_mult
-Knot multiplicity. All inserted meshlines will have this multiplicity. The continuity across meshlines is given as C^{p-m}, where p is the polynomial degree of the spline and m is the multiplicity of the line
+Knot multiplicity. All inserted meshlines will have this multiplicity. The continuity across meshlines is given as <img src="http://mathurl.com/hr3d6ot.png" width="48">, where p is the polynomial degree of the spline and m is the multiplicity of the line
 -   Attributes: None
 -   Value: The meshline multiplicity
 
