@@ -7,7 +7,7 @@ Support available in IFEM
 -----
 IFEM supports two modes of parallel computations.
 
--   Distributed memory (MPI) parallelization through ![PETSc](PETSc-support "wikilink")
+-   Distributed memory (MPI) parallelization through [PETSc](PETSc-support "wikilink")
 -   Shared memory (OpenMP) parallelization through OpenMP
 
 Distributed memory parallelization
