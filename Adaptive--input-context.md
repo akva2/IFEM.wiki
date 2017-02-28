@@ -19,7 +19,6 @@ The &lt;adaptive&gt; context is used for everything related to adaptive simulati
   </adaptive>                                                                  
 ```
 
-
 ### maxstep
 Termination criterium. The maximum number of adaptive steps to perform.
 -   Attributes: None
@@ -41,7 +40,6 @@ Example:
 ```
 
 ### errtol
---------
 Termination criterium. The error tolerance used (when analytic solution is available). Measured in percentage.
 -   Attributes: None
 -   Value: The error tolerance
@@ -64,18 +62,6 @@ Example:
 <beta>10</beta>
 <beta type="truebeta">10</beta>
 <beta type="threashold">50</beta>
-```
-### symmetry
-For symmetric problems, i.e. when we expect the mesh to be symmetric. The refinement scheme will always refine a number of elements which is a multiple of the symmetry-value.
-
-**This is deprecated**. It is possible to set the value, but it is not used for anything.
-
--   Attributes: None
--   Value: The number symmetry axes.
-
-Example:
-``` xml
-<symmetry>2</symmetry>
 ```
 
 ### knot_mult
