@@ -4,7 +4,7 @@
 Welcome to the IFEM wiki. Your guide to everything IFEM.
 
 ## Compiling IFEM
-- See Readme.md
+- See [README.md](https://github.com/OPM/IFEM/blob/master/README.md)
 
 ## Using IFEM
 -  [General input file format](General-input-format "wikilink")
