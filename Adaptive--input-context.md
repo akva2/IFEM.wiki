@@ -3,7 +3,7 @@
 
 The &lt;adaptive&gt; context is used for everything related to adaptive simulations.
 
-** Example: **
+**Example:**
 ``` xml
   <adaptive>                                                                   
     <maxstep>3</maxstep>                                                       
