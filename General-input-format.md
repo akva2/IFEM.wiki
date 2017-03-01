@@ -35,7 +35,7 @@ The "simulation" tag is the root tag and shall always be present. Additionally, 
 
 ### Available contexts
 - [The &lt;adaptive&gt; context](Adaptive--input-context "wikilink")
-- [The &lt;boundaryconditions&gt; context](The-Boundaryconditions-context "wikilink")
+- [The &lt;boundaryconditions&gt; context](Boundaryconditions-context "wikilink")
 - [The &lt;discretization&gt; context](Discretization-context "wikilink")
 - [The &lt;eigensolver&gt; context](Eigensolver-context "wikilink")
 - [The &lt;geometry&gt; context](Geometry-context "wikilink")
