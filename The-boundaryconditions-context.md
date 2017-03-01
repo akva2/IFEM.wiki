@@ -43,7 +43,7 @@ Example:
 Use this to define Neumann-type boundary conditions.
 A Neumann boundary condition is described through
 - _set_ - The topologyset to apply the boundary condition to.
-- _type_ - The type of the boundary condition specification (anasol, expression, constant, linear).
+- _type_ - The type of the boundary condition specification (anasol, expression, constant, linear, generic).
 - _direction_ - The direction of the Neumann condition for vector fields (0 = along normal, 1,2,3 for a given global coordinate direction).
 
 Here the anasol type only makes sense for problems where a known analytic solution is available.
