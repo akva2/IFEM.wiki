@@ -184,6 +184,7 @@ Example:
 <topology>
   <connection master="1" midx="4" slave="2" sidx="3"/>
 </topology>
+```
 
 ### triangular
 The existence of this tag enables the use of linear, triangular elements in 2D.
