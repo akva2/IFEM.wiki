@@ -1,11 +1,17 @@
-The <discretization> context
+The _discretization_ context
 ============================
 
-The discretization context if for everything related to the discretization of the problem.
--   Attributes:
-` type - The type of discretization to use (lagrange, spectral, splines, lrsplines)`
+The discretization context is used for parameters related to the discretization of the problem.
+-   Attributes: _type_ - The type of discretization to use (lagrange, spectral, splines, lrsplines)
 
-&lt;nGauss&gt;
+**Example:**
+``` xml
+  <discretization type="lrsplines">
+    <nGauss>3 4</nGauss>
+  </discretization>
+```
+
+### nGauss
 --------
 Use this to set the number of Gaussian quadrature points to use.
 
@@ -16,7 +22,5 @@ One or two (space-separated) values can be specified. If specified, the second v
 
 Example:
 ``` xml
-  <discretization type="lrsplines">
-    <nGauss>3 4</nGauss>
-  </discretization>
+<nGauss>3 4</nGauss>
 ```
