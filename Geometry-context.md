@@ -129,17 +129,16 @@ Use this to group topological entities. Used for applying boundary conditions, e
 #### set
 Attributes:
 - _name_ - The name of the topology set.
-- _type_ - The type of the topological entities in this group (face, edge, vertex).
+- _type_ - The type of the topological entities in this group (face, edge, vertex).
 - _closure_ - Whether or not to include end points (closed, open).
 
-Value: One or more &lt;item&gt; tags`
-
+Value: One or more &lt;item&gt; tags
 
 ##### item
 Attributes:
-    patch - The patch this entity exists on`
-`        Value:`
-`          Space separated list of entities (one indexed).`
+- _patch_ - The patch this entity exists on
+
+Value: Space separated list of entities (one indexed).
 
 Example:
 ``` xml
