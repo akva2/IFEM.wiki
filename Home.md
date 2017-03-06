@@ -12,7 +12,7 @@ Linear elasticity solvers. Covers a wide range of symmetry-formulations, beam el
 
 https://github.com/OPM/IFEM-Elasticity
 
-<img src="https://github.com/akva2/IFEM/raw/wiki/doc/wiki/PipeJoint.png" width="600px"/>
+<img src="https://github.com/akva2/IFEM/raw/wiki/doc/wiki/PipeJoint-vibration.png" width="600px"/>
 
 #### Poro-Elasticity
 
