@@ -24,6 +24,27 @@ Solver for fracture dynamics. This requires the Elasticity application above.
 
 https://github.com/OPM/IFEM-OpenFrac
 
+## IFEM infrastructure
+
+You might also appreciate the following stand-alone applications which makes working with IFEM on a day-to-day basis a little easier. While none of these are required, they are encouraged.
+
+#### GPM
+
+Grid-property modeler. This is a package to resolve any topology arising in a multi-patch models so you don't have to specify this by hand.
+
+https://github.com/sintefmath/IFEM-GPM
+
+#### Splipy
+
+Scripting language to create and manipulate spline objects in python. Very convenient for the creation of complex geometries.
+
+https://github.com/sintefmath/splipy
+
+#### SplineGUI
+
+Graphical user-interface to visualize geometry files. Also allows the user to set boundary conditions by point & click
+
+https://github.com/VikingScientist/SplineGUI
 
 ***
 
