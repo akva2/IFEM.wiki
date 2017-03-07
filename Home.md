@@ -49,7 +49,8 @@ Graphical user-interface to visualize geometry files. Also allows the user to se
 https://github.com/VikingScientist/SplineGUI
 
 ***
-
+## IFEM Background
+- See [About IFEM](About-IFEM "wikilink")
 
 ## Compiling IFEM
 - See [README.md](https://github.com/OPM/IFEM/blob/master/README.md)
