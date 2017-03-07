@@ -5,7 +5,35 @@ Welcome to the IFEM wiki. Your guide to everything IFEM.
 
 The structure of IFEM is that you have a core library (this repository) and several applications built on top of this. To start using it you will first need to clone and compile the core library followed by either making your own applications or downloading existing ones. The default location to put these applications is in the Apps-folder.
 
+***
+
+## IFEM Background
+- See [About IFEM](About-IFEM "wikilink")
+
+## Compiling IFEM
+- See [README.md](https://github.com/OPM/IFEM/blob/master/README.md)
+
+## Using IFEM
+-  [General input file format](General-input-format "wikilink")
+-  [Symbolic expression support](Expression-functions "wikilink")
+-  [Parallel computations](Parallel-computations "wikilink")
+
+## Developing in IFEM
+-   [Regression testing in IFEM](Test-suite "wikilink")
+
+***
+
 ## IFEM applications
+
+#### Poisson
+Poisson solvers. Used to model electric potential, temperature distribution and a wide range of other applications.
+
+https://github.com/OPM/IFEM-Poisson
+
+#### Darcy
+Darcy solvers. Used to model i.e. flow through porous media
+
+https://github.com/OPM/IFEM-Darcy
 
 #### Elasticity
 Linear elasticity solvers. Covers a wide range of symmetry-formulations, beam elements, thermal expansions and academic problems with known exact solutions.
@@ -25,6 +53,16 @@ https://github.com/OPM/IFEM-PoroElasticity
 Solver for fracture dynamics. This requires the Elasticity application above.
 
 https://github.com/OPM/IFEM-OpenFrac
+
+#### Thermo-Elasticity
+Solver for thermo-elastic problems. This couples the elasticity solver (which is required) with a heat-solver.
+
+https://github.com/OPM/IFEM-ThermoElasticity
+
+#### Advection-Diffusion
+Solver for the advection-diffusion equation. This is used to model continuum transport given by two effects: dispersion (diffusion) and convection (advection).
+
+https://github.com/OPM/IFEM-AdvectionDiffusion
 
 ## IFEM infrastructure
 
@@ -47,18 +85,3 @@ https://github.com/sintefmath/splipy
 Graphical user-interface to visualize geometry files. Also allows the user to set boundary conditions by point & click
 
 https://github.com/VikingScientist/SplineGUI
-
-***
-## IFEM Background
-- See [About IFEM](About-IFEM "wikilink")
-
-## Compiling IFEM
-- See [README.md](https://github.com/OPM/IFEM/blob/master/README.md)
-
-## Using IFEM
--  [General input file format](General-input-format "wikilink")
--  [Symbolic expression support](Expression-functions "wikilink")
--  [Parallel computations](Parallel-computations "wikilink")
-
-## Developing in IFEM
--   [Regression testing in IFEM](Test-suite "wikilink")
