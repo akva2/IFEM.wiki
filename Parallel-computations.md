@@ -16,8 +16,8 @@ When you utilize distributed memory parallelization through PETSc, a patch is th
 
 ``` xml
 <partitioning procs=2">
-  <part proc="0" lower="1" upper="3">
-  <part proc="1" lower="4" upper="6">
+  <part proc="0" lower="1" upper="3"/>
+  <part proc="1" lower="4" upper="6"/>
 </partitioning>
 ```
 
