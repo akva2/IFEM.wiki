@@ -35,6 +35,8 @@ Darcy solvers. Used to model flow in porous media
 
 https://github.com/OPM/IFEM-Darcy
 
+<img src="https://github.com/akva2/IFEM/raw/wiki/doc/wiki/DarcyPipe.png" width="600px"/>
+
 #### Elasticity
 Linear elasticity solvers. Covers a wide range of symmetry-formulations, beam elements, thermal expansions and academic problems with known exact solutions.
 
