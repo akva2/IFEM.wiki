@@ -31,7 +31,7 @@ Poisson solvers. Used to model electric potential, temperature distribution and 
 https://github.com/OPM/IFEM-Poisson
 
 #### Darcy
-Darcy solvers. Used to model i.e. flow through porous media
+Darcy solvers. Used to model flow in porous media
 
 https://github.com/OPM/IFEM-Darcy
 
