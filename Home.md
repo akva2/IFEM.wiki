@@ -30,6 +30,8 @@ Poisson solvers. Used to model electric potential, temperature distribution and 
 
 https://github.com/OPM/IFEM-Poisson
 
+<img src="https://github.com/akva2/IFEM/raw/wiki/doc/wiki/DipolePoisson.png" width="600px"/>
+
 #### Darcy
 Darcy solvers. Used to model flow in porous media
 
