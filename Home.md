@@ -58,6 +58,8 @@ Solver for fracture dynamics. This requires the Elasticity application above.
 
 https://github.com/OPM/IFEM-OpenFrac
 
+<img src="https://github.com/akva2/IFEM/raw/wiki/doc/wiki/Fracture.png" width="600px"/>
+
 #### Thermo-Elasticity
 Solver for thermo-elastic problems. This couples the elasticity solver (which is required) with a heat-solver.
 
@@ -83,6 +85,8 @@ https://github.com/sintefmath/IFEM-GPM
 Scripting language to create and manipulate spline objects in python. Very convenient for the creation of complex geometries.
 
 https://github.com/sintefmath/splipy
+
+<img src="https://github.com/akva2/IFEM/raw/wiki/doc/wiki/Geometry.png" width="600px"/>
 
 #### SplineGUI
 
