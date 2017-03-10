@@ -2,7 +2,7 @@ The _discretization_ context
 ============================
 
 The discretization context is used for parameters related to the discretization of the problem.
--   Attributes: _type_ - The type of discretization to use (lagrange, spectral, splines, lrsplines)
+-   Attributes: _type_ - The type of discretization to use (lagrange, spectral, splines, lrsplines or triangles)
 
 **Example:**
 ``` xml
