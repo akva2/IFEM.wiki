@@ -1,5 +1,4 @@
 # Main Page
-==================
 
 Welcome to the IFEM wiki. Your guide to everything IFEM.
 
